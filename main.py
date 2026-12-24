@@ -2,7 +2,7 @@
 #
 # メインモジュール
 #
-# Copyright (c) 2023-2024 led-mirage
+# Copyright (c) 2023-2026 led-mirage
 # このソースコードは MITライセンス の下でライセンスされています。
 # ライセンスの詳細については、このプロジェクトのLICENSEファイルを参照してください。
 
@@ -20,8 +20,8 @@ from voicevox_api import VoicevoxAPI
 from coeiroink_api import CoeiroinkApi
 
 APP_NAME = "ずんだGPT"
-APP_VERSION = "0.6.0"
-COPYRIGHT = "Copyright 2023-2024 led-mirage"
+APP_VERSION = "0.7.0"
+COPYRIGHT = "Copyright 2023-2026 led-mirage"
 SETTING_FILE = "settings.json"
 
 settings = None

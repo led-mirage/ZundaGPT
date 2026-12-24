@@ -159,4 +159,4 @@ cython_debug/
 #.idea/
 
 image/*
-log/*
+/log/

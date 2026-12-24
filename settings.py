@@ -2,7 +2,7 @@
 #
 # アプリケーション設定クラス
 #
-# Copyright (c) 2023-2024 led-mirage
+# Copyright (c) 2023-2026 led-mirage
 # このソースコードは MITライセンス の下でライセンスされています。
 # ライセンスの詳細については、このプロジェクトのLICENSEファイルを参照してください。
 
@@ -35,7 +35,7 @@ class Settings:
         self._user_speed_scale = 1.2
         self._user_pitch_scale = 0.0
         self._chat_api = "OpenAI"
-        self._chat_model = "gpt-3.5-turbo-1106"
+        self._chat_model = "gpt-6-luna"
         self._chat_instruction = "君は優秀なアシスタント。ずんだもんの話し方で話す。具体的には語尾に「のだ」または「なのだ」をつけて自然に話す。回答は１００文字以内で簡潔に行う。"
         self._chat_bad_response = "答えられないのだ"
         self._chat_history_size = 6
