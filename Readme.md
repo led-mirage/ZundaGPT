@@ -1,14 +1,10 @@
 # <img src="zundagpt.ico" width="48"> ずんだGPT
 
-Copyright (c) 2023-2024 led-mirage
+Copyright (c) 2023-2026 led-mirage
 
 ## 概要
 
 ずんだもんとチャットするアプリなのだ。ずんだもんの声で答えてくれるのが特徴なのだ。
-
-v0.4.0からA.I.VOICEにも対応したのだ！
-
-v0.6.0からCOEIROINKにも対応したのだ！
 
 ## スクリーンショット
 
@@ -16,12 +12,12 @@ https://github.com/led-mirage/ZundaGPT/assets/139528700/3996d2d5-0180-495d-8b12-
 
 ## 動作確認環境
 
-- Windows 11 Pro 23H2
-- Python 3.12.0
-- VOICEVOX 0.14.10
-- VOICEVOX ENGINE 0.14.6
-- A.I.VOICE Editor 1.4.9.0
-- COEIROINK v.2.2.1
+- Windows 11 Pro 26H2
+- Python 3.13
+- VOICEVOX 0.26.1
+- VOICEVOX ENGINE 0.26.0
+- A.I.VOICE Editor 1.4.10.0
+- COEIROINK v.2.13.0
 
 ## 必要なもの
 
@@ -70,7 +66,7 @@ COEIROINK … https://coeiroink.com/
 
 以下のリンクから ZundaGPT.ZIP をダウンロードして、作成したフォルダに展開するのだ。
 
-https://github.com/led-mirage/ZundaGPT/releases/tag/v0.6.0
+https://github.com/led-mirage/ZundaGPT/releases/tag/v0.7.0
 
 #### 3. 実行
 
@@ -212,7 +208,7 @@ A.I.VOICEの場合、この設定は無効なのだ。読み上げ方はA.I.VOIC
 
 需要がないと思うのでAzure OpenAI Serviceの詳しい説明は省略するのだ。使いたい人は自分で調べて欲しいのだ。
 
-#### ✨ chat_model（既定値 gpt-3.5-turbo-1106）
+#### ✨ chat_model（既定値 gpt-6-luna）
 
 OpenAIのテキスト生成のモデル名を指定するのだ。これを変更することでAIの賢さが変わるのだ。既定はリーズナブルなGTP3.5を使用しているのだ。もっと賢くしたい場合はGPT4.0系も使えるけれど、その分利用量が上がるので注意するのだ。使用できるモデルの一覧と利用料金は以下のリンクで確認できるのだ。
 
@@ -375,12 +371,12 @@ WindowsのIME設定で「以前のバージョンのMicrosoft IMEを使う」と
 
 ## 使用しているライブラリ
 
-### 🔖 openai 1.4.0
+### 🔖 openai 3.74.1
 
 ホームページ： https://github.com/openai/openai-python  
 ライセンス：Apache License 2.0
 
-### 🔖 requests 2.31.0
+### 🔖 requests 2.34.2
 
 ホームページ： https://requests.readthedocs.io/en/latest/  
 ライセンス：Apache License 2.0
@@ -395,14 +391,14 @@ WindowsのIME設定で「以前のバージョンのMicrosoft IMEを使う」と
 ホームページ：https://psutil.readthedocs.io/en/latest/#  
 ライセンス：BSD 3-Clause License
 
-### 🔖 pythonnet 3.0.3
+### 🔖 pythonnet 3.0.5
 
 ホームページ：https://github.com/pythonnet/pythonnet  
 ライセンス：MIT License
 
 ## ライセンス
 
-© 2023 led-mirage
+© 2023-2026 led-mirage
 
 本アプリケーションは [MITライセンス](https://opensource.org/licenses/MIT) の下で公開されているのだ。詳細については、プロジェクトに含まれる LICENSE ファイルを参照して欲しいのだ。
 
@@ -447,8 +443,9 @@ WindowsのIME設定で「以前のバージョンのMicrosoft IMEを使う」と
 - COEIROINK対応
 - プロンプト文字列設定の変更と追加
 
-## さいごに
+### 0.7.0 (2026/12/24)
 
-楽しいと感じてくれると嬉しいのだ。また、使った感想などをissueなどに書き込んでくれるともっと嬉しいのだ。不定期でバージョンアップしていく予定なのでよろしくお願いしますなのだ。
-
-それでは、ハッピー・コーディング！
+- 実行環境を Python 3.13.17 に更新
+- 同梱の `settings.json` で OpenAI のモデルを `gpt-6-luna` に変更
+- 依存関係を整理し、OpenAI SDK、Requests、pythonnet、PyInstaller を更新
+- VOICEVOX Engine 0.26.0 で音声合成できるよう、API リクエストの JSON 送信を修正

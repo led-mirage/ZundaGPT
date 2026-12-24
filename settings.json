@@ -13,7 +13,7 @@
     "user_speed_scale": 1.2,
     "user_pitch_scale": 0.0,
     "chat_api": "OpenAI",
-    "chat_model": "gpt-3.5-turbo-1106",
+    "chat_model": "gpt-6-luna",
     "chat_instruction": "君は優秀なアシスタント。ずんだもんの話し方で話す。具体的には語尾に「のだ」または「なのだ」をつけて自然に話す。回答は１００文字以内で簡潔に行う。",
     "chat_bad_response": "答えられないのだ",
     "chat_history_size": 6,
